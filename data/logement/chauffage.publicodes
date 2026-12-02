@@ -170,10 +170,8 @@ logement . chauffage . gaz . consommation estimée via le coût . facteur:
   unité: €/kWh
   note: |
     Cette formule nous permet de passer des €/mois aux kWh/an : le kWh coût x centimes par mois sur 12 mois.
-
-    Voir l'onglet "Calcul consommation Energie" du [tableur MicMac](https://avenirclimatique.org/wp-content/uploads/2020/04/2020-04-12_MicMac_V2.6.xlsx)
-    Mis à jour via un petit algorithme de calcul en janvier 2022, suite aux hausses historiques du prix en 2021.
-    La valeur pour 2022 est approximativement de 0.104 €/kWh.
+    Le détail du calcul est disponible dans prix du gaz publicodes et s'appui sur le fichier 'maj_prix_gaz_v2_Paris'
+    La valeur pour 2026 est approximativement de 0.20 €/kWh.
 
 ### Tout ce qui trait au biogaz est commenté --> on considère un FE unique réseau
 #logement . chauffage . gaz . biogaz:
@@ -850,5 +848,6 @@ logement . chauffage . réseau de chaleur . intensité carbone:
   formule: 0.171
   unité: kgCO2e/kWh
   note: |
-    Réseau de chaleur/75 PARIS PARIS ET COMMUNES LIMITROPHES - 7501C/Moyenne 2021 à 2023
-    https://base-empreinte.ademe.fr/donnees/jeu-donnees/7e7dbad6-86d0-305b-b934-476f93f4a93f/0/false/null
+    Facteur d'émission issu des données du réseau de chaleur urbain publié par [France Chaleur Urbaine](https://france-chaleur-urbaine.beta.gouv.fr/reseaux/7501C)
+    On considère le contenu carbone en ACV qui est plus complet que le contenu carbone en émisssions directes car le contenu ACV inclue les phases 
+    d'extraction et transport des combustibles. Plus d'infos sur ce [rapport](file:///C:/Users/conta/Downloads/RCT55_Contenu_carbone_RCF.pdf), voir page 2

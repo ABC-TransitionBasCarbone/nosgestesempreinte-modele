@@ -17,7 +17,7 @@ logement . construction . empreinte amortie:
       - base
       - rafraichissement
       - rénovation
-      - déforestation
+#      - déforestation #Même si dans bilan la variable déforestation est à 'non', je commente également
       - artificialisation sols
   unité: kgCO2e/m2
 
